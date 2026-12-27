@@ -1,0 +1,80 @@
+[
+  {
+    "case_id": "quantity",
+    "input_id": "fixture-1",
+    "baseline_id": "initial-1",
+    "key_fields": [
+      "id"
+    ],
+    "compare_fields": [
+      "result",
+      "quantity"
+    ],
+    "expect_empty": false
+  },
+  {
+    "case_id": "rule-off",
+    "input_id": "fixture-2",
+    "baseline_id": "initial-2",
+    "key_fields": [
+      "id"
+    ],
+    "compare_fields": [
+      "result",
+      "quantity"
+    ],
+    "expect_empty": true
+  },
+  {
+    "case_id": "rule-on",
+    "input_id": "fixture-3",
+    "baseline_id": "initial-3",
+    "key_fields": [
+      "id"
+    ],
+    "compare_fields": [
+      "result",
+      "quantity"
+    ],
+    "expect_empty": false
+  },
+  {
+    "case_id": "missing-observation",
+    "input_id": "fixture-4",
+    "baseline_id": "initial-4",
+    "key_fields": [
+      "id"
+    ],
+    "compare_fields": [
+      "result",
+      "quantity"
+    ],
+    "expect_empty": false
+  },
+  {
+    "case_id": "duplicate-key",
+    "input_id": "fixture-5",
+    "baseline_id": "initial-5",
+    "key_fields": [
+      "id"
+    ],
+    "compare_fields": [
+      "result",
+      "quantity"
+    ],
+    "expect_empty": false
+  },
+  {
+    "case_id": "unplanned-empty",
+    "input_id": "fixture-6",
+    "baseline_id": "initial-6",
+    "key_fields": [
+      "id"
+    ],
+    "compare_fields": [
+      "result",
+      "quantity"
+    ],
+    "expect_empty": false
+  }
+]
