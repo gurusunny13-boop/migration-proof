@@ -1,0 +1,65 @@
+{
+  "quantity": {
+    "input_id": "fixture-1",
+    "baseline_id": "initial-1",
+    "run_id": "invented-target-1",
+    "revision": "fixture-B",
+    "status": "observed",
+    "rows": [
+      {
+        "id": "sample",
+        "result": "selected",
+        "quantity": 4
+      }
+    ]
+  },
+  "rule-off": {
+    "input_id": "fixture-2",
+    "baseline_id": "initial-2",
+    "run_id": "invented-target-2",
+    "revision": "fixture-B",
+    "status": "observed",
+    "rows": []
+  },
+  "rule-on": {
+    "input_id": "fixture-3",
+    "baseline_id": "initial-3",
+    "run_id": "invented-target-3",
+    "revision": "fixture-B",
+    "status": "observed",
+    "rows": [
+      {
+        "id": "sample",
+        "result": "selected",
+        "quantity": 3
+      }
+    ]
+  },
+  "duplicate-key": {
+    "input_id": "fixture-5",
+    "baseline_id": "initial-5",
+    "run_id": "invented-target-5",
+    "revision": "fixture-B",
+    "status": "observed",
+    "rows": [
+      {
+        "id": "sample",
+        "result": "selected",
+        "quantity": 3
+      },
+      {
+        "id": "sample",
+        "result": "selected",
+        "quantity": 3
+      }
+    ]
+  },
+  "unplanned-empty": {
+    "input_id": "fixture-6",
+    "baseline_id": "initial-6",
+    "run_id": "invented-target-6",
+    "revision": "fixture-B",
+    "status": "observed",
+    "rows": []
+  }
+}
